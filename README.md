@@ -15,9 +15,9 @@
 
 <br>
 
-<img src="badges/version-label.png" alt="الإصدار" height="30"><img src="https://img.shields.io/github/v/release/Moatefemara/jihad-app?label=&color=1E8C6E&style=flat-square" alt="رقم أحدث إصدار" height="30">
-<img src="badges/android.png" alt="أندرويد ٧ فأحدث" height="30">
-<img src="badges/free.png" alt="مجاني وبدون إعلانات" height="30">
+<img src="badges/free.png" alt="مجاني وبدون إعلانات" height="28">
+<img src="badges/android.png" alt="أندرويد ٧ فأحدث" height="28">
+<img src="https://img.shields.io/github/v/release/Moatefemara/jihad-app?label=&color=1E8C6E&style=for-the-badge" alt="رقم أحدث إصدار" height="28"><img src="badges/version-label.png" alt="الإصدار" height="28">
 
 <br><br>
 
