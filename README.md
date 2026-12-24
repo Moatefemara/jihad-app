@@ -11,13 +11,13 @@
 
 <br>
 
-<a href="https://github.com/Moatefemara/jihad-app/releases/latest/download/Jihad.apk"><img src="https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84_%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82_%D9%84%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-1E8C6E?style=for-the-badge&logo=android&logoColor=white" alt="تحميل التطبيق لأندرويد" height="44"></a>
+<a href="https://github.com/Moatefemara/jihad-app/releases/latest/download/Jihad.apk"><img src="badges/download.png" alt="تحميل التطبيق لأندرويد" height="52"></a>
 
 <br>
 
-<img src="https://img.shields.io/github/v/release/Moatefemara/jihad-app?label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=1E8C6E" alt="الإصدار">
-<img src="https://img.shields.io/badge/%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-%D9%A7_%D9%81%D8%A3%D8%AD%D8%AF%D8%AB-3DBE9B" alt="أندرويد ٧ فأحدث">
-<img src="https://img.shields.io/badge/%D9%85%D8%AC%D8%A7%D9%86%D9%8A-%D8%A8%D8%AF%D9%88%D9%86_%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-3DBE9B" alt="مجاني وبدون إعلانات">
+<img src="badges/version-label.png" alt="الإصدار" height="30"><img src="https://img.shields.io/github/v/release/Moatefemara/jihad-app?label=&color=1E8C6E&style=flat-square" alt="رقم أحدث إصدار" height="30">
+<img src="badges/android.png" alt="أندرويد ٧ فأحدث" height="30">
+<img src="badges/free.png" alt="مجاني وبدون إعلانات" height="30">
 
 <br><br>
 
@@ -162,7 +162,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Moatefemara/jihad-app/releases/latest/download/Jihad.apk"><img src="https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84_Jihad.apk-1E8C6E?style=for-the-badge&logo=android&logoColor=white" alt="تحميل Jihad.apk" height="44"></a>
+<a href="https://github.com/Moatefemara/jihad-app/releases/latest/download/Jihad.apk"><img src="badges/download-apk.png" alt="تحميل Jihad.apk" height="52"></a>
 
 </div>
 
